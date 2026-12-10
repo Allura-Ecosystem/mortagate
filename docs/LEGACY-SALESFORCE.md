@@ -5,6 +5,8 @@
 
 Before ADR-36, this repository presented Veridact as a Salesforce mortgage audit replay and quality-control platform. That work included Salesforce DX metadata under `force-app/`, Apex controllers and a pure policy-evaluation kernel, Lightning Web Components, Agentforce definitions, audit-event/receipt objects, demos, and Salesforce-specific planning documents.
 
+The [CaseFile pilot walkthrough](../force-app/README.md#casefile-pilot-walkthrough) documents a separate December 2026 Developer Edition test with two synthetic records and screenshots of the employee agent’s replies.
+
 ## Preserved historical evidence
 
 The former public README recorded these date-scoped results as verified on 2026-06-23 against the development org alias `mortagate-de`:
