@@ -177,7 +177,7 @@ See [Ecosystem relationships](docs/ECOSYSTEM.md) for both directions of each rel
 
 ## CaseFile Salesforce pilot
 
-On December 10, 2026, a reviewer tested **Draft evidence request** from two open synthetic audit cases in Salesforce. The CaseFile Agentforce employee agent read each case’s tracked evidence. One case produced a three-document request for human review. The other explained that there were no tracked documents to request.
+In the experimental Salesforce Developer Edition pilot, a reviewer tested **Draft evidence request** from two open synthetic cases on December 10, 2026. The shortcut ran the evidence action for the open case. Reviewers could also ask the Agentforce employee agent follow-up questions. One case produced a three-document draft that requires a reviewer to choose an authorized recipient and deadline. The other flagged an empty inventory for reconciliation against the applicable checklist.
 
 ![CaseFile pilot workflow. Open the case, ask the employee agent to draft a request, and review the reply for that case’s inventory.](docs/infographics/casefile/evidence-request.png)
 
