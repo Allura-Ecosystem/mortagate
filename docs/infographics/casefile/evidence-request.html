@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How CaseFile drafts an evidence request</title>
+<style>
+* { box-sizing: border-box }
+body { margin: 0; background: #faf9f5; color: #192c43; font: 18px/1.4 system-ui, sans-serif }
+main { max-width: 1100px; margin: auto; padding: 38px 48px 32px }
+header { border-bottom: 1px solid #c4cbcd; padding-bottom: 20px }
+p, h1, h2 { margin: 0 }
+.scope { font-size: 15px; font-weight: 700; color: #265461 }
+h1 { margin: 6px 0; font-size: clamp(32px, 4vw, 48px); line-height: 1.12; letter-spacing: -.035em }
+.flow, .outcomes { display: grid; gap: 20px; margin-top: 22px }
+.flow { grid-template-columns: repeat(3, 1fr) }
+.flow section { border-top: 4px solid #34718b; padding-top: 10px }
+h2 { margin-bottom: 5px; font-size: 23px; line-height: 1.25 }
+.outcomes { grid-template-columns: repeat(2, 1fr) }
+.outcomes section { padding: 18px 22px; background: #e6f2ee; border-left: 5px solid #28654d }
+.outcomes section:last-child { background: #f7ecde; border-color: #915623 }
+footer { margin-top: 19px; padding-top: 14px; border-top: 1px solid #c4cbcd; font-size: 16px }
+@media(max-width: 700px) { main { padding: 22px } .flow, .outcomes { grid-template-columns: 1fr } }
+</style>
+<main>
+<header><p class="scope">CaseFile · Experimental Salesforce pilot</p>
+<h1>How CaseFile drafts an evidence request</h1>
+<p>The open case supplies the context. Its evidence inventory determines the reply.</p></header>
+<div class="flow">
+<section><h2>1. Open the case</h2><p>The auditor selects <strong>Draft evidence request</strong> in the record’s chat.</p></section>
+<section><h2>2. Read the inventory</h2><p>The button calls the Apex evidence action with the open record ID.</p></section>
+<section><h2>3. Review the reply</h2><p>The auditor sees the logged result in chat and can ask Agentforce a follow-up.</p></section>
+</div>
+<div class="outcomes">
+<section><h2>Three documents missing</h2><p>In AC-000624, the draft asks for the appraisal, final title policy and recorded mortgage. The auditor selects the authorized recipient and deadline.</p></section>
+<section><h2>No documents tracked</h2><p>In AC-000627, the assistant explains that the inventory is empty. Completeness is unassessed until the reviewer reconciles the file against the applicable required-document checklist.</p></section>
+</div>
+<footer>Observed on synthetic test cases · December 10, 2026 · The auditor decides whether to send a request.</footer>
+</main>
+</html>

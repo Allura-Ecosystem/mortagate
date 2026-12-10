@@ -9,7 +9,7 @@
 Mortgate helps an authorized employee inventory supplied loan-file documents, identify missing or conflicting evidence, compare a supplied deterministic policy replay, and draft an audit packet. It does **not** approve or deny credit, set pricing, issue notices, contact borrowers, or write to a loan system of record.
 
 > [!IMPORTANT]
-> ADR-36 made the Microsoft Copilot Cowork package the entire current product on 2026-08-28. The Salesforce/Veridact implementation under [`force-app/`](force-app/) is retained only as historical evidence and is not supported for new development or deployment.
+> ADR-36 made the Microsoft Copilot Cowork package the entire current product on 2026-08-28. The separate [CaseFile pilot walkthrough](force-app/README.md#casefile-pilot-walkthrough) shows the Salesforce Developer Edition workflow tested on synthetic records in December 2026.
 
 ## What Mortgate is — and is not
 
@@ -175,9 +175,13 @@ Mortgate is a product repository, not a replacement for shared ecosystem service
 
 See [Ecosystem relationships](docs/ECOSYSTEM.md) for both directions of each relationship and degraded behavior.
 
-## Historical Salesforce evidence
+## CaseFile Salesforce pilot
 
-The deprecated Veridact/Salesforce implementation is intentionally preserved so prior work and validation claims remain auditable. Historical claims are date-scoped, not current operational claims. See [Legacy Salesforce/Veridact record](docs/LEGACY-SALESFORCE.md) and the warning in [`force-app/README.md`](force-app/README.md).
+In the experimental Salesforce Developer Edition pilot, a reviewer tested **Draft evidence request** from two open synthetic cases on December 10, 2026. The shortcut ran the evidence action for the open case. Reviewers could also ask the Agentforce employee agent follow-up questions. One case produced a three-document draft that requires a reviewer to choose an authorized recipient and deadline. The other flagged an empty inventory for reconciliation against the applicable checklist.
+
+![CaseFile pilot workflow. Open the case, ask the employee agent to draft a request, and review the reply for that case’s inventory.](docs/infographics/casefile/evidence-request.png)
+
+See both replies in the [CaseFile screenshot walkthrough](force-app/README.md#casefile-pilot-walkthrough). The [historical implementation record](docs/LEGACY-SALESFORCE.md) covers the earlier Salesforce work.
 
 ## License
 
